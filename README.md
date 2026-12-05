@@ -3,6 +3,30 @@
 
 ---
 
+## 📅 2026년 12월 6일
+
+### 🦷 치과 업계 뉴스
+- **DENTEX 2026 부스 배정 마무리**: 대한공중보건치과의사회가 주최하는 DENTEX 2026이 12월 5일 부스 배정을 마쳤으며, 사전등록은 무료입니다. (출처: [치과신문](https://dentalnews.or.kr/index.html))
+- **개정 의료법 시행·비대면진료 하위법령 앞두고 치과계 대응**: 치병협이 복지부 자료의 각주가 '치과병원 제외'로 적혀 법령과 상충한다고 지적했습니다. (출처: [치과신문](https://www.dentalnews.or.kr/))
+- **국립대치과병원 소관 부처 이관 법안 논의**: 국립대치과병원 설치법 개정안의 소관 부처를 교육부에서 복지부로 옮기는 안이 법사위를 거쳐 본회의 표결을 앞두고 있습니다. (출처: [치과신문](https://www.dentalnews.or.kr/news/article.html?no=46229))
+
+### 💡 치과 기술 트렌드
+- **AI 전자차트·진료 기록 자동화**: 오스템임플란트가 진료 대화를 실시간 텍스트로 바꾸고 음성을 구분해 핵심 정보를 자동 기록하는 AI 기능을 확대하고 있습니다. (출처: [헬로티](https://www.hellot.net/mobile/article.html?no=113124))
+- **SIDEX 2026 'AI 필수시대'**: 임플란트 식립 위치 계획과 임시 보철 설계 등 AI 워크플로우의 치과 활용 방안이 소개됐습니다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=47161))
+- **치과 로봇 시장 확대**: AI 기반 자율 석션 로봇과 수술 보조 로봇 등 치과용 로봇이 잇따라 공개되고 있습니다. (출처: [브런치](https://brunch.co.kr/@kid008/1208))
+
+### 🏥 건강보험 정책
+- **65세 이상 완전 무치악 임플란트 급여 적용**: 2027년 1월부터 대상 약 7만 명에게 임플란트 2개가 지원되며, 연 약 1,600억원의 재정이 투입될 전망입니다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=48170))
+- **소아·청소년 광중합형 복합레진 지원 연령 확대**: 지원 연령 상한이 12세에서 13세로 올라가 약 14만 명이 추가 혜택을 받습니다. (출처: [데일리메디](https://www.dailymedi.com/dmedi/news/news_view.php?wr_id=940344))
+- **2026년 치과 수가 2% 인상**: 치과의원 기준 급여 임플란트 수가는 1치당 135만1,040원입니다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=48270))
+
+### 📣 SNS 마케팅 트렌드
+- **인스타그램 콘텐츠는 '전환 설계'로**: 환자가 상담 전 망설이는 지점에 맞춰 콘텐츠를 만드는 것이 분위기 연출보다 효과적이라는 병원 마케팅 분석입니다. (출처: [아이보스](https://www.i-boss.co.kr/ab-6141-57343))
+- **SNS와 검색 채널 연계**: 환자는 SNS 이후 병원명 검색·플레이스·후기를 확인하므로 병원 정보가 부족하면 신뢰를 잃는다는 지적입니다. (출처: [아이보스](https://www.i-boss.co.kr/ab-6141-72427))
+- **2026 치과 SNS 마케팅 가이드**: 모든 채널보다 환자가 있는 플랫폼에 집중하라는 해외 가이드입니다. (출처: [Sendible](https://sendible.com/insights/dental-social-media-marketing))
+
+---
+
 ## 📅 2026년 12월 5일
 
 ### 🦷 치과 업계 뉴스
@@ -993,26 +1017,6 @@
 ### 📣 SNS 마케팅 트렌드
 - **Dentaltown: 2026년 인스타그램이 치과 환자 확보를 바꾸는 방식**: 실제 시술 사례, 교육 영상, 직원 소개 등 진정성 있는 콘텐츠와 숏폼 활용을 권한다. 국내 의료광고 규정은 별도 확인이 필요하다. (출처: [Dentaltown](https://www.dentaltown.com/channel/post/24706/how-instagram-is-transforming-dental-marketing-in-2026-patient-growth-guide))
 - **치과 인스타그램 광고 가이드**: 9:16 세로 영상, 신규 환자용 15~30초·시술 설명용 45~60초 길이와 반경 기반 지역 타겟팅을 제안한다. (출처: [Fluxnote](https://fluxnote.io/ko-KR/guides/dental-video-ads-for-instagram))
-
----
-
-## 📅 2026년 11월 05일
-
-### 🦷 치과 업계 뉴스
-- **치과계 숙원 결실, 무치악 임플란트 '급여 적용'**: 대한치과의사협회가 약 10년간 추진해 온 만 65세 이상 완전 무치악 환자의 임플란트 건강보험 적용이 결실을 맺었다는 보도다. (출처: [데일리메디](https://www.dailymedi.com/dmedi/news/news_view.php?wr_id=940344))
-- **2026 DIDEX 대구국제치과종합학술대회 개최 보도**: 7월 3~5일 대구 EXCO 서관에서 열린 학술대회·기자재전시회 소식이다. 오늘은 11월 신규 국내 업계 뉴스를 추가로 확인하지 못했다. (출처: [코르메디](https://kormedi.com/2829813/))
-
-### 💡 치과 기술 트렌드
-- **[SIDEX 2026] AI 필수시대, 우리 치과 활용 방안은?**: AI 영상 진단, 3D 수술 시뮬레이션, 임플란트 수술 보조 로봇 등 AI 활용 방안이 소개됐다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=47161))
-- **디오, DIM 2026에서 AI 기반 임플란트 설계 자동화 발표**: 클라우드 기반 통합 플랫폼 구축을 핵심 과제로 제시했다. (출처: [스페셜타임스](https://www.specialtimes.co.kr/news/articleView.html?idxno=474017))
-
-### 🏥 건강보험 정책
-- **2027년 1월부터 65세 이상 완전 무치악 임플란트 급여 적용**: 보건복지부가 7월 건정심 소위원회에 보장 혁신방안을 보고했으며, 아동 광중합형 복합레진 급여 대상도 12세에서 13세로 확대될 예정이다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=48170))
-- **임플란트 가격 인하 기대 보도**: 치아가 없는 어르신의 임플란트 부담이 줄어든다는 방송 보도다. 세부 기준은 공단 공고 확인이 필요하다. (출처: [SBS Biz](https://biz.sbs.co.kr/amp/article/20000324995))
-
-### 📣 SNS 마케팅 트렌드
-- **Dentaltown: 2026년 인스타그램이 치과 환자 확보를 바꾸는 방식**: 실제 시술 사례·교육 영상·직원 소개 등 진정성 있는 콘텐츠와 숏폼, 지역 타겟 광고 활용을 권한다. 국내 의료광고 규정은 별도 확인이 필요하다. (출처: [Dentaltown](https://www.dentaltown.com/blog/post/24706/how-instagram-is-transforming-dental-marketing-in-2026-patient-growth-guide))
-- **치과 SNS 기념일 콘텐츠 캘린더 활용**: 세계 구강보건의 날 등 기념일을 콘텐츠 일정에 미리 반영하라는 제안이다. (출처: [Sendible](https://www.sendible.com/insights/dental-holidays-to-celebrate-on-social-media))
 
 ---
 
