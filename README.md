@@ -428,6 +428,26 @@
 
 ---
 
+## 📅 2026년 12월 7일
+
+### 🦷 치과 업계 뉴스
+- **국립치의학연구원 대구 유치 경쟁**: 대구시와 지역 5개 의약단체가 "정치가 아닌 공정·역량으로 정해야 한다"는 입장문을 발표했습니다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=48271))
+- **DENTEX 2026 사전등록 진행**: 대한공중보건치과의사회가 주최하는 DENTEX 2026이 부스 배정을 마치고 무료 사전등록을 받고 있습니다. (출처: [치과신문](https://dentalnews.or.kr/index.html))
+
+### 💡 치과 기술 트렌드
+- **치과용 자율 석션 로봇 공개**: 덴탈로보틱스가 피지컬 AI 기반 자율주행 석션 로봇을 선보였고, 니오시스 요미(Yomi)는 3D 영상에서 해부 구조를 수초 만에 라벨링하는 AI 계획 기능을 갖췄습니다. (출처: [브런치](https://brunch.co.kr/@kid008/1208))
+- **AI 기반 보철 설계와 TMJ 분석**: 덴티움이 SIDEX 2026에서 AI와 디지털 기술을 결합한 신제품을 공개했으며, AI CAD/CAM으로 당일·1시간 보철이 현실화되고 있다는 분석입니다. 대부분 기업 홍보 성격이라 임상 근거는 별도 확인이 필요합니다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=47161))
+
+### 🏥 건강보험 정책
+- **무치악 임플란트 급여, 2027년 1월 시행 예정**: 2026년 9월 건정심에서 '건강보험 보장 1단계 혁신방안'이 의결돼 만 65세 이상 완전 무치악 어르신도 임플란트 2개를 지원받게 되며, 세부 기준은 고시 전입니다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=48170))
+- **보장성 확대 요구**: 무치악 임플란트 급여화 이후에도 보장성을 더 넓혀야 한다는 치과계 의견이 나왔습니다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=48270))
+
+### 📣 SNS 마케팅 트렌드
+- **생성형 AI 홍보 콘텐츠, 검증 필수**: 개원가에서 생성형 AI로 SNS 콘텐츠를 만드는 사례가 늘지만 사실과 다르거나 과장된 내용이 섞일 수 있어 교차 확인이 필요하다는 경고입니다. (출처: [치과신문](https://www.dentalnews.or.kr/news/article.html?no=45224))
+- **환자가 있는 플랫폼에 집중**: 모든 채널보다 환자가 실제로 머무는 플랫폼(Google 비즈니스 프로필 등)에 집중하라는 2026 치과 SNS 마케팅 가이드입니다. (출처: [Sendible](https://sendible.com/insights/dental-social-media-marketing))
+
+---
+
 ## 📅 2026년 12월 6일
 
 ### 🦷 치과 업계 뉴스
@@ -1043,26 +1063,6 @@
 
 ### 📣 SNS 마케팅 트렌드
 - **인스타그램이 치과 환자 유치의 핵심 채널로 부상**: 환자들이 예약 전 인스타그램 피드와 리뷰를 확인하며, 꾸밈없는 진료 현장·교육 콘텐츠가 신뢰를 높인다는 분석이다. 국내 적용 시 의료광고 심의 기준 확인이 필요하다. (출처: [Dentaltown](https://www.dentaltown.com/blog/post/24706/how-instagram-is-transforming-dental-marketing-in-2026-patient-growth-guide))
-
----
-
-## 📅 2026년 11월 06일
-
-### 🦷 치과 업계 뉴스
-- **공중보건치과의사 학술 보수교육 개최**: 제19회 공중보건치과의사 학술 보수교육이 10월 30일 코엑스에서 열려 사랑니 발치, 라미네이트·심미보철 강연이 진행됐다. (출처: [코엑스](https://www.coex.co.kr/?p=62515))
-- **2026 중국 치과 박람회, AI 기반 임상 솔루션 공개**: 10월 13~16일 상하이에서 AI 임상 솔루션과 현장 체험, 글로벌 비즈니스 기회를 내세운 박람회가 열렸다. (출처: [뉴시스](https://www.newsis.com/view/ALSX20260811_0000007184))
-
-### 💡 치과 기술 트렌드
-- **[SIDEX 2026] 국제종합학술대회 최고 흥행 키워드 'AI'**: 임상과 경영 전반에서 AI 활용 전략이 다뤄졌고 AI 영상 진단, 3D 수술 시뮬레이션, 임플란트 수술 보조 로봇 등이 소개됐다. (출처: [치과신문](https://dentalnews.or.kr/mobile/article.html?no=47450))
-- **디오, DIM 2026에서 AI 기반 임플란트 설계 자동화 발표**: 진단부터 수술·보철 제작까지 데이터를 연결하는 클라우드 통합 플랫폼을 핵심 과제로 제시했다. (출처: [스페셜타임스](https://www.specialtimes.co.kr/news/articleView.html?idxno=474017))
-
-### 🏥 건강보험 정책
-- **65세 이상 완전 무치악 임플란트 급여 적용**: 건정심이 9월 8일 의결했으며 2027년 1월 시행 예정이고, 아동 광중합형 복합레진 급여 연령도 12세에서 13세로 확대된다. 세부 기준은 고시 확인이 필요하다. (출처: [치과신문](https://www.dentalnews.or.kr/mobile/article.html?no=48170))
-- **무치악 임플란트 급여 적용, 치과계 숙원 결실**: 약 10년간 추진해 온 사안이 결실을 맺었다는 보도로, 임플란트 지원 시 완전틀니는 중복 지원되지 않는다. (출처: [데일리메디](https://www.dailymedi.com/dmedi/news/news_view.php?wr_id=940344))
-
-### 📣 SNS 마케팅 트렌드
-- **Dentaltown: 2026년 인스타그램이 치과 환자 확보를 바꾸는 방식**: 실제 시술 사례, 교육 영상, 직원 소개 등 진정성 있는 콘텐츠와 숏폼 활용을 권한다. 국내 의료광고 규정은 별도 확인이 필요하다. (출처: [Dentaltown](https://www.dentaltown.com/channel/post/24706/how-instagram-is-transforming-dental-marketing-in-2026-patient-growth-guide))
-- **치과 인스타그램 광고 가이드**: 9:16 세로 영상, 신규 환자용 15~30초·시술 설명용 45~60초 길이와 반경 기반 지역 타겟팅을 제안한다. (출처: [Fluxnote](https://fluxnote.io/ko-KR/guides/dental-video-ads-for-instagram))
 
 ---
 
